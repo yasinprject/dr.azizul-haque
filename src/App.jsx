@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import './index.css';
 
-const GOOGLE_APP_URL = "https://script.google.com/macros/s/AKfycbyl8Wr4May2e7A0iN2UFIHxXYDn8p3XRuZBCo1oSe-XSpoMMhzfp23BCIiXkt4Lgdac/exec";
+const GOOGLE_APP_URL = "https://dr-azizul-serial.hmmd72738.workers.dev/";
 
 function App() {
   const [scrolled, setScrolled] = useState(false);
